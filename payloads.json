@@ -1,0 +1,64 @@
+{
+  "name": "Custom Payloads",
+  "icons_url": "icons.json",
+  "payloads": [
+    {
+      "id": "ps5-dump-forge",
+      "name": "PS5 Dump Forge",
+      "filename": "ps5-dump-forge.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
+      "description": "Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095.",
+      "version": "v0.6.4",
+      "last_update": "2026-12-12",
+      "category": "Utilities & Tools",
+      "checksum": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883",
+      "author": "quer3q",
+      "details_url": "https://github.com/quer3q/ps5-dump-forge#readme",
+      "source": "https://github.com/quer3q/ps5-dump-forge"
+    },
+    {
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/ps5_suite_server.elf",
+      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
+      "version": "v8.1.1",
+      "last_update": "2026-11-09",
+      "category": "Uncategorized",
+      "author": "manos555555",
+      "source": "https://github.com/manos555555/PS5-Suite",
+      "details_url": "https://github.com/manos555555/PS5-Suite#readme",
+      "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237"
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "description": "Patches for Grand Theft Auto VI. Load it before you start the game.",
+      "version": "v1.9.5",
+      "last_update": "2026-12-06",
+      "category": "Games",
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
+      "author": "ZiZc3",
+      "icon_key": "vi-patch",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/v1.9.5/README.md",
+      "source": "https://github.com/ZiZc3/VI-Patch"
+    },
+    {
+      "id": "gtavi-unlockfps",
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.0.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+      "description": "All-in-one GTA VI live runtime tuner for PS5 & PS5 Pro: FPS Unlocker, Native GPU Frame Generation & VRR LFC, 120 Hz, PS5 ReShade, Camera FOV & Ultrawide, Anti-Downgrade, DRS and Dynamic Weather",
+      "version": "v2.4.0",
+      "last_update": "2026-12-16",
+      "category": "Game Patches",
+      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
+      "author": "HSgod",
+      "icon_key": "vicetuner",
+      "details_url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/README.md",
+      "source": "https://github.com/HSgod/ViceTuner"
+    }
+  ]
+}
