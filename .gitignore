@@ -1,4 +1,5 @@
-# Subir solo los catálogos JSON; el resto queda solo en local
+# Solo se publican los catálogos JSON generados; el programa y la configuración quedan en local
 *
 !.gitignore
-!*.json
+!payloads.json
+!icons.json
