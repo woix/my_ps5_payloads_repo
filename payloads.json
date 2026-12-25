@@ -60,6 +60,20 @@
       "source": "https://github.com/quer3q/ps5-dump-forge"
     },
     {
+      "id": "ps5-account-activator",
+      "name": "ps5-account-activator",
+      "filename": "AIO-Activator_v2.1.0.elf",
+      "url": "https://github.com/Epinorr/ps5-account-activator/releases/download/v2.1.0/AIO-Activator_v2.1.0.elf",
+      "description": "PS5 Account Activator & NP Fake Signin",
+      "version": "v2.1.0",
+      "last_update": "2026-10-17",
+      "category": "Uncategorized",
+      "author": "Epinorr",
+      "source": "https://github.com/Epinorr/ps5-account-activator",
+      "details_url": "https://github.com/Epinorr/ps5-account-activator#readme",
+      "checksum": "92ef418c503aea340b058485b42f917f2ceedcc4b64acd6867d20cc30c9e93ff"
+    },
+    {
       "id": "ps5-suite",
       "name": "PS5-Suite",
       "filename": "ps5_suite_server.elf",
